@@ -8784,6 +8784,7 @@ GameObject:
   - component: {fileID: 518835465089382038}
   - component: {fileID: 3953969623061606391}
   - component: {fileID: 593806828134615389}
+  - component: {fileID: 3953969623061606392}
   m_Layer: 0
   m_Name: Wing1
   m_TagString: Untagged
@@ -8814,13 +8815,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 77948092370946324}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -0.4795165, y: 0.20279057, z: -0.476694}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2726353275069421003}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!23 &593806828134615389
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8877,6 +8878,7 @@ GameObject:
   - component: {fileID: 1810154335270545889}
   - component: {fileID: 2992232246488235827}
   - component: {fileID: 8615239229871708838}
+  - component: {fileID: 8615239229871708839}
   m_Layer: 0
   m_Name: Wing3
   m_TagString: Untagged
@@ -8910,6 +8912,7 @@ GameObject:
   - component: {fileID: 251153902594691586}
   - component: {fileID: 5989537317814577236}
   - component: {fileID: 7316930511731323468}
+  - component: {fileID: 7316930511731323469}
   m_Layer: 0
   m_Name: Wing2
   m_TagString: Untagged
@@ -8959,6 +8962,7 @@ GameObject:
   - component: {fileID: 6545606658589851174}
   - component: {fileID: 4700607543319737624}
   - component: {fileID: 9218163177933349721}
+  - component: {fileID: 9218163177933349722}
   m_Layer: 0
   m_Name: Wing4
   m_TagString: Untagged
@@ -9061,6 +9065,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 77948092370946324}
   m_Mesh: {fileID: -1012395410306439865, guid: 28445e57b1367cb47804f48268e59f88, type: 3}
+--- !u!114 &3953969623061606392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77948092370946324}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37f76f360ad48c947b554968fb249811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wingSpeed: 3000
 --- !u!33 &4700607543319737624
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -9190,6 +9207,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &7316930511731323469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2356202107032974483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37f76f360ad48c947b554968fb249811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wingSpeed: 3000
 --- !u!1 &8120156044577696391
 GameObject:
   m_ObjectHideFlags: 0
@@ -9268,6 +9298,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8615239229871708839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703398475575164438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37f76f360ad48c947b554968fb249811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wingSpeed: 3000
 --- !u!23 &9218163177933349721
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -9313,6 +9356,19 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &9218163177933349722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3146441141308956677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37f76f360ad48c947b554968fb249811, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wingSpeed: 3000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
